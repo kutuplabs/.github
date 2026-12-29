@@ -16,7 +16,6 @@ Small, reliable tools for two jobs: running AI coding agents unattended, and get
 | API | What you get |
 | --- | --- |
 | [TEFAS Fund Data](https://apify.com/kutuplabs/tefas-fund-data) | Prices, returns and portfolio breakdown of Turkish investment funds |
-| [KAP Fund Filings](https://apify.com/kutuplabs/kap-fund-filings) | Fund disclosures from Turkey's Public Disclosure Platform, with full text |
 | [Resmi Gazete and SPK Monitor](https://apify.com/kutuplabs/resmi-gazete-spk-monitor) | Daily Official Gazette entries and Capital Markets Board bulletins |
 
 ## Industrial automation

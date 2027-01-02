@@ -15,7 +15,7 @@ Small, reliable tools for two jobs: running AI coding agents unattended, and get
 
 | API | What you get |
 | --- | --- |
-| [TEFAS Fund Data](https://apify.com/kutuplabs/tefas-fund-data) | Prices, returns and portfolio breakdown of Turkish investment funds |
+| [TEFAS Fund Data](https://apify.com/kutuplabs/tefas-fund-data) | Daily prices and returns of Turkish investment and pension funds |
 | [Resmi Gazete and SPK Monitor](https://apify.com/kutuplabs/resmi-gazete-spk-monitor) | Daily Official Gazette entries and Capital Markets Board bulletins |
 
 ## Free data client (open source, MIT)
@@ -35,6 +35,6 @@ Small, reliable tools for two jobs: running AI coding agents unattended, and get
 
 | Tool | What it does |
 | --- | --- |
-| [twincat-library-reader](https://github.com/kutuplabs/twincat-library-reader) | Reads namespaces and function block types from a compiled TwinCAT/CODESYS .library file |
+| [twincat-library-reader](https://github.com/kutuplabs/twincat-library-reader) | Lists the names in a TwinCAT or CODESYS library file and finds where a project uses them |
 
 Questions and requests: open an issue on the relevant repository.
